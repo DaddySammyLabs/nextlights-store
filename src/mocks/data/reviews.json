@@ -1,0 +1,66 @@
+[
+  {
+    "id": "review-001",
+    "productId": "prod-001",
+    "user": {
+      "name": "Alex Morgan",
+      "avatar": "https://i.pravatar.cc/150?img=12"
+    },
+    "rating": 5,
+    "text": {
+      "ru": "Отличный смартфон. Камера и производительность на высоте.",
+      "uz": "Ajoyib smartfon. Kamera va ishlash tezligi juda yaxshi.",
+      "en": "Excellent smartphone. Great camera and performance."
+    },
+    "createdAt": "2026-12-05T10:00:00.000Z",
+    "isVerified": true
+  },
+  {
+    "id": "review-002",
+    "productId": "prod-001",
+    "user": {
+      "name": "Sarah Johnson",
+      "avatar": "https://i.pravatar.cc/150?img=47"
+    },
+    "rating": 5,
+    "text": {
+      "ru": "Очень красивый дизайн и удобный интерфейс.",
+      "uz": "Juda chiroyli dizayn va qulay interfeys.",
+      "en": "Beautiful design and comfortable interface."
+    },
+    "createdAt": "2026-12-07T10:00:00.000Z",
+    "isVerified": true
+  },
+  {
+    "id": "review-003",
+    "productId": "prod-004",
+    "user": {
+      "name": "Daniel Smith",
+      "avatar": "https://i.pravatar.cc/150?img=33"
+    },
+    "rating": 5,
+    "text": {
+      "ru": "Очень удобные кроссовки. Подошли идеально.",
+      "uz": "Juda qulay krossovkalar. Juda mos keldi.",
+      "en": "Very comfortable sneakers. Perfect fit."
+    },
+    "createdAt": "2026-12-08T10:00:00.000Z",
+    "isVerified": true
+  },
+  {
+    "id": "review-004",
+    "productId": "prod-009",
+    "user": {
+      "name": "Emma Wilson",
+      "avatar": "https://i.pravatar.cc/150?img=44"
+    },
+    "rating": 4,
+    "text": {
+      "ru": "Хорошее качество звука и удобная посадка.",
+      "uz": "Ovoz sifati yaxshi va quloqda qulay turadi.",
+      "en": "Good sound quality and comfortable fit."
+    },
+    "createdAt": "2026-12-09T10:00:00.000Z",
+    "isVerified": true
+  }
+]

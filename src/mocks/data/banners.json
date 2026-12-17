@@ -1,0 +1,56 @@
+[
+  {
+    "id": "banner-001",
+    "title": {
+      "ru": "Технологии будущего",
+      "uz": "Kelajak texnologiyalari",
+      "en": "Technology of the Future"
+    },
+    "subtitle": {
+      "ru": "Открой для себя новые устройства и выгодные предложения.",
+      "uz": "Yangi qurilmalar va foydali takliflarni kashf eting.",
+      "en": "Discover new devices and exclusive offers."
+    },
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+    "background": "#7655E8",
+    "link": "/catalog?category=electronics",
+    "isActive": true,
+    "order": 1
+  },
+  {
+    "id": "banner-002",
+    "title": {
+      "ru": "Стиль начинается здесь",
+      "uz": "Uslub shu yerdan boshlanadi",
+      "en": "Your Style Starts Here"
+    },
+    "subtitle": {
+      "ru": "Обнови гардероб с коллекцией современных брендов.",
+      "uz": "Zamonaviy brendlar kolleksiyasi bilan garderobingizni yangilang.",
+      "en": "Refresh your wardrobe with modern fashion brands."
+    },
+    "image": "https://images.unsplash.com/photo-1445205170230-053b83016050",
+    "background": "#40345F",
+    "link": "/catalog?category=clothing",
+    "isActive": true,
+    "order": 2
+  },
+  {
+    "id": "banner-003",
+    "title": {
+      "ru": "Выгодные покупки каждый день",
+      "uz": "Har kuni foydali xaridlar",
+      "en": "Great Deals Every Day"
+    },
+    "subtitle": {
+      "ru": "Выбирай любимые товары по привлекательным ценам.",
+      "uz": "Sevimli mahsulotlaringizni qulay narxlarda tanlang.",
+      "en": "Find your favorite products at attractive prices."
+    },
+    "image": "https://images.unsplash.com/photo-1472851294608-062f824d29cc",
+    "background": "#30264D",
+    "link": "/catalog",
+    "isActive": true,
+    "order": 3
+  }
+]
