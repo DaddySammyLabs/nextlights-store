@@ -61,7 +61,8 @@ export default function PopularProducts() {
         </p>
       )}
 
-      {data && <ProductGrid products={data.slice(0, 8)} />}
+      {/* {data && <ProductGrid products={data.slice(0, 8)} />} */}
+      {data && <ProductGrid products={data.slice(0, 8)} priorityFirst />}
     </section>
   );
 }

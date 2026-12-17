@@ -1,0 +1,194 @@
+Отлично! 🎉 Фундамент Violet Marketplace уже работает:
+
+TypeScript — без ошибок.
+
+Production Build — успешно.
+
+Главная страница — работает.
+
+Каталог — работает.
+
+Страница товара /product/[slug] — работает.
+
+Мобильная навигация — подключена.
+
+Корзина и избранное — интегрированы через AppContext.
+
+Мультиязычность — RU / UZ / EN.
+
+Следующий этап — Корзина и избранное
+Предлагаю двигаться последовательно:
+
+Корзина /cart — список товаров, изменение количества, удаление, итоговая стоимость.
+
+Избранное /favorites — товары, добавленные пользователем.
+
+Оформление заказа /checkout — адрес, телефон, способ доставки, подтверждение.
+
+Профиль /profile — данные пользователя и история заказов.
+
+Начнём с полноценной корзины, сохраняя текущую архитектуру и дизайн Violet Marketplace.
+
+Пришли вывод команды:
+
+
+bash
+find src/sections src/app src/components -maxdepth 3 -type f
+Я подготовлю следующий этап с полным кодом файлов, учитывая уже существующую структуру, чтобы не создавать дубликаты.
+
+
+--- ---- ---- ---- ---- ---
+
+
+YusufKarim@MacBook-Pro--Yusuf nextlights-store % find src/sections src/app src/components -maxdepth 3 -type f
+src/sections/home/PopularProducts/index.tsx
+src/sections/home/HomeSection.tsx
+src/sections/catalog/CatalogFilters/index.tsx
+src/sections/catalog/CatalogHeader/index.tsx
+src/sections/catalog/CatalogSection.tsx
+src/sections/catalog/CatalogProducts/index.tsx
+src/sections/product/ProductDetails/index.tsx
+src/app/catalog/page.tsx
+src/app/icon.svg
+src/app/product/[slug]/page.tsx
+src/app/layout.tsx
+src/app/error.tsx
+src/app/loading.tsx
+src/app/page.tsx
+src/app/globals.css
+src/app/not-found.tsx
+src/app/providers.tsx
+src/app/template.tsx
+src/components/ui/Container.tsx
+src/components/ui/Button.tsx
+src/components/layout/Footer/index.tsx
+src/components/layout/PageTransition.tsx
+src/components/layout/MobileNavigation.tsx
+src/components/layout/LanguageSwitcher.tsx
+src/components/layout/Header/index.tsx
+src/components/product/ProductCard/index.tsx
+src/components/product/ProductGrid/index.tsx
+src/components/product/ProductPrice/index.tsx
+src/components/product/ProductRating/index.tsx
+YusufKarim@MacBook-Pro--Yusuf nextlights-store %
+
+
+--- ---- ---- ---- ---- ---
+
+Отлично. Структура проекта понятна. Ничего из существующих компонентов удалять не будем.
+
+Переходим к следующему этапу: полноценная корзина Violet Marketplace.
+
+Сделаем её не просто визуальной страницей, а рабочим функционалом:
+
+Отображение добавленных товаров.
+
+Изменение количества через + и −.
+
+Удаление отдельных товаров.
+
+Очистка всей корзины.
+
+Автоматический пересчёт стоимости.
+
+Проверка наличия товара.
+
+Адаптивный дизайн для мобильных устройств.
+
+Мультиязычность RU / UZ / EN.
+
+Сохранение корзины после перезагрузки страницы.
+
+Используем существующие useApp, useCart и AppContext, без создания второго глобального состояния.
+
+1. Сначала проверим существующую реализацию
+Пришли содержимое этих файлов:
+
+
+bash
+cat src/hooks/useCart.ts
+cat src/hooks/useFavorites.ts
+cat src/context/AppContext.tsx
+cat src/types/product.types.ts
+cat src/hooks/useAppState.ts
+cat src/configs/navigation.config.ts
+И проверим, существует ли уже маршрут корзины:
+
+
+bash
+ls src/app
+2. Что создадим
+БУДУЩАЯ СТРУКТУРА
+
+
+text
+src/
+├── app/
+│   └── cart/
+│       └── page.tsx
+│
+├── sections/
+│   └── cart/
+│       ├── CartSection.tsx
+│       ├── CartItems/
+│       │   └── index.tsx
+│       ├── CartSummary/
+│       │   └── index.tsx
+│       └── EmptyCart/
+│           └── index.tsx
+│
+├── hooks/
+│   └── useCart.ts
+│
+└── components/
+    └── cart/
+        └── CartItem/
+            └── index.tsx
+Это целевая структура. Сначала проверим текущие файлы, чтобы не дублировать уже готовую логику.
+
+Важно: будем отправлять полный код каждого изменяемого файла, а не отдельные фрагменты, чтобы тебе было проще копировать и не допускать ошибок TypeScript.
+
+После этого проверим:
+
+
+bash
+bunx tsc --noEmit
+bun run build
+Начинаем с корзины.
+
+
+
+
+--- ---- ---- ---- ---- ---
+Отлично! Структура аккуратная. Корзину не трогаем — теперь создаём избранное ❤️
+
+Сделаем по той же архитектуре, что и корзину.
+
+Шаг 1. Создаём структуру
+Выполни в терминале:
+
+
+bash
+mkdir -p src/sections/favorites/FavoritesGrid
+mkdir -p src/sections/favorites/EmptyFavorites
+mkdir -p src/components/favorites/FavoriteItem
+
+```
+src/
+├── app/
+│   └── favorites/
+│       └── page.tsx
+│
+├── sections/
+│   └── favorites/
+│       ├── FavoritesSection.tsx
+│       ├── FavoritesGrid/
+│       │   └── index.tsx
+│       └── EmptyFavorites/
+│           └── index.tsx
+│
+└── components/
+    └── favorites/
+        └── FavoriteItem/
+            └── index.tsx
+            ```

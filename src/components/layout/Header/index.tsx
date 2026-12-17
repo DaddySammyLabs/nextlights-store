@@ -12,11 +12,10 @@ import LanguageSwitcher from "@/components/layout/LanguageSwitcher";
 import { useApp } from "@/context/AppContext";
 
 export default function Header() {
-  const { t } = useApp();
+  const { t, cartCount, favoritesCount } = useApp();
 
   return (
     <header className="sticky top-0 z-40 hidden border-b border-gray-100 bg-white/95 backdrop-blur-xl md:block">
-      {/* <header className=" sticky top-0 z-40 bg-white/95 backdrop-blur-xl"> */}
       <Container>
         <div className="flex h-[76px] items-center gap-8">
           <Link
@@ -51,21 +50,45 @@ export default function Header() {
           </div>
 
           <div className="flex items-center gap-5">
+            {/* Favorites */}
+
             <Link
               href={PAGES.FAVORITES}
               className="flex flex-col items-center gap-1 text-gray-600 transition hover:text-primary"
             >
-              <Heart size={21} />
+              <span className="relative">
+                <Heart size={21} />
+
+                {favoritesCount > 0 && (
+                  <span className="absolute -right-3 -top-2 flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-rose-500 px-1 text-[10px] font-bold text-white">
+                    {favoritesCount > 99 ? "99+" : favoritesCount}
+                  </span>
+                )}
+              </span>
+
               <span className="text-[11px]">{t.common.favorites}</span>
             </Link>
+
+            {/* Cart */}
 
             <Link
               href={PAGES.CART}
               className="flex flex-col items-center gap-1 text-gray-600 transition hover:text-primary"
             >
-              <ShoppingCart size={21} />
+              <span className="relative">
+                <ShoppingCart size={21} />
+
+                {cartCount > 0 && (
+                  <span className="absolute -right-3 -top-2 flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-violet-600 px-1 text-[10px] font-bold text-white">
+                    {cartCount > 99 ? "99+" : cartCount}
+                  </span>
+                )}
+              </span>
+
               <span className="text-[11px]">{t.common.cart}</span>
             </Link>
+
+            {/* Profile */}
 
             <Link
               href={PAGES.PROFILE}

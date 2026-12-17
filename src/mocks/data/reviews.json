@@ -1,66 +1,66 @@
 [
   {
     "id": "review-001",
-    "productId": "prod-001",
+    "productId": "product-001",
     "user": {
-      "name": "Alex Morgan",
-      "avatar": "https://i.pravatar.cc/150?img=12"
+      "id": "user-001",
+      "name": "Ali Karimov",
+      "avatar": null
     },
     "rating": 5,
-    "text": {
-      "ru": "Отличный смартфон. Камера и производительность на высоте.",
-      "uz": "Ajoyib smartfon. Kamera va ishlash tezligi juda yaxshi.",
-      "en": "Excellent smartphone. Great camera and performance."
-    },
-    "createdAt": "2026-12-05T10:00:00.000Z",
-    "isVerified": true
+    "title": "Отличный товар!",
+    "comment": "Качество полностью соответствует описанию. Очень доволен покупкой. Рекомендую!",
+    "images": [],
+    "isVerified": true,
+    "helpfulCount": 12,
+    "createdAt": "2026-11-20T10:30:00.000Z"
   },
   {
     "id": "review-002",
-    "productId": "prod-001",
+    "productId": "product-001",
     "user": {
-      "name": "Sarah Johnson",
-      "avatar": "https://i.pravatar.cc/150?img=47"
+      "id": "user-002",
+      "name": "Madina Saidova",
+      "avatar": null
     },
-    "rating": 5,
-    "text": {
-      "ru": "Очень красивый дизайн и удобный интерфейс.",
-      "uz": "Juda chiroyli dizayn va qulay interfeys.",
-      "en": "Beautiful design and comfortable interface."
-    },
-    "createdAt": "2026-12-07T10:00:00.000Z",
-    "isVerified": true
+    "rating": 4,
+    "title": "Хорошая покупка",
+    "comment": "Товар хороший, доставка удобная. Есть небольшие замечания, но в целом всё отлично.",
+    "images": [],
+    "isVerified": true,
+    "helpfulCount": 7,
+    "createdAt": "2026-11-18T14:20:00.000Z"
   },
   {
     "id": "review-003",
-    "productId": "prod-004",
+    "productId": "product-001",
     "user": {
-      "name": "Daniel Smith",
-      "avatar": "https://i.pravatar.cc/150?img=33"
+      "id": "user-003",
+      "name": "John Smith",
+      "avatar": null
     },
     "rating": 5,
-    "text": {
-      "ru": "Очень удобные кроссовки. Подошли идеально.",
-      "uz": "Juda qulay krossovkalar. Juda mos keldi.",
-      "en": "Very comfortable sneakers. Perfect fit."
-    },
-    "createdAt": "2026-12-08T10:00:00.000Z",
-    "isVerified": true
+    "title": "Very satisfied",
+    "comment": "Great product and excellent quality. Everything works as expected.",
+    "images": [],
+    "isVerified": false,
+    "helpfulCount": 4,
+    "createdAt": "2026-11-15T09:00:00.000Z"
   },
   {
     "id": "review-004",
-    "productId": "prod-009",
+    "productId": "product-001",
     "user": {
-      "name": "Emma Wilson",
-      "avatar": "https://i.pravatar.cc/150?img=44"
+      "id": "user-004",
+      "name": "Aziza Rahimova",
+      "avatar": null
     },
-    "rating": 4,
-    "text": {
-      "ru": "Хорошее качество звука и удобная посадка.",
-      "uz": "Ovoz sifati yaxshi va quloqda qulay turadi.",
-      "en": "Good sound quality and comfortable fit."
-    },
-    "createdAt": "2026-12-09T10:00:00.000Z",
-    "isVerified": true
+    "rating": 3,
+    "title": "Нормально",
+    "comment": "Товар соответствует ожиданиям, но хотелось бы немного лучшего качества.",
+    "images": [],
+    "isVerified": true,
+    "helpfulCount": 2,
+    "createdAt": "2026-11-10T12:00:00.000Z"
   }
 ]

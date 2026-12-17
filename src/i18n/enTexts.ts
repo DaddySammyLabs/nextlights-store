@@ -14,6 +14,7 @@ const enTexts = {
     buyNow: "Buy now",
     viewAll: "View all",
     loading: "Loading...",
+    checkout: "Proceed to checkout",
   },
 
   navigation: {
@@ -48,6 +49,7 @@ const enTexts = {
     notFound: "Page not found",
     tryAgain: "Try again",
   },
+  checkout: "Proceed to checkout",
 } satisfies typeof ruTexts;
 
 export default enTexts;

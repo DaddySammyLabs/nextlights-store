@@ -12,6 +12,7 @@ const ruTexts = {
     buyNow: "Купить сейчас",
     viewAll: "Смотреть все",
     loading: "Загрузка...",
+    checkout: "Оформить заказ",
   },
 
   navigation: {
@@ -46,6 +47,7 @@ const ruTexts = {
     notFound: "Страница не найдена",
     tryAgain: "Попробовать снова",
   },
+  checkout: "Оформить заказ",
 };
 
 export default ruTexts;

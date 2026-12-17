@@ -14,6 +14,7 @@ const uzTexts = {
     buyNow: "Hozir xarid qilish",
     viewAll: "Barchasini ko'rish",
     loading: "Yuklanmoqda...",
+    checkout: "Buyurtmani rasmiylashtirish",
   },
 
   navigation: {
@@ -48,6 +49,7 @@ const uzTexts = {
     notFound: "Sahifa topilmadi",
     tryAgain: "Qayta urinib ko'ring",
   },
+  checkout: "Buyurtmani rasmiylashtirish",
 } satisfies typeof ruTexts;
 
 export default uzTexts;

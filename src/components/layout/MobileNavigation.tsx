@@ -9,7 +9,8 @@ import { useApp } from "@/context/AppContext";
 
 function MobileNavigationContent() {
   const pathname = usePathname();
-  const { t } = useApp();
+
+  const { t, cartCount, favoritesCount } = useApp();
 
   const translations = {
     home: t.navigation.home,
@@ -37,6 +38,13 @@ function MobileNavigationContent() {
               ? pathname === "/"
               : pathname === item.href || pathname.startsWith(`${item.href}/`);
 
+          const count =
+            item.key === "favorites"
+              ? favoritesCount
+              : item.key === "cart"
+                ? cartCount
+                : 0;
+
           return (
             <Link
               key={item.key}
@@ -48,7 +56,28 @@ function MobileNavigationContent() {
                 ${active ? "text-primary" : "text-gray-400 hover:text-gray-700"}
               `}
             >
-              <Icon size={21} strokeWidth={active ? 2.5 : 1.8} />
+              <span className="relative">
+                <Icon size={21} strokeWidth={active ? 2.5 : 1.8} />
+
+                {count > 0 && (
+                  <span
+                    className={`
+                      absolute -right-3 -top-2
+                      flex h-[17px] min-w-[17px]
+                      items-center justify-center
+                      rounded-full px-1
+                      text-[9px] font-bold text-white
+                      ${
+                        item.key === "favorites"
+                          ? "bg-rose-500"
+                          : "bg-violet-600"
+                      }
+                    `}
+                  >
+                    {count > 99 ? "99+" : count}
+                  </span>
+                )}
+              </span>
 
               <span className="text-[10px] font-medium">
                 {translations[item.key]}

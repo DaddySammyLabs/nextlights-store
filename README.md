@@ -164,9 +164,15 @@ src/
 │   │   └── CatalogProducts.tsx
 │   │
 │   └── product/
-│       ├── ProductInfoSection.tsx
-│       ├── ProductDescriptionSection.tsx
-│       └── RelatedProductsSection.tsx
+│       └── components/
+│           └── ProductReviews/
+│               ├── index.tsx
+│               ├── ReviewsSummary/
+│               │   └── index.tsx
+│               ├── ReviewsList/
+│               │   └── index.tsx
+│               └── ReviewForm/
+│                   └── index.tsx
 │
 ├── context/
 │   └── AppContext.tsx
@@ -178,6 +184,7 @@ src/
 │   ├── useFavorites.ts
 │   ├── useMediaQuery.ts
 │   └── useDebounce.ts
+│   └── useReviews.ts
 │
 ├── configs/
 │   ├── pages.config.ts
@@ -196,6 +203,7 @@ src/
 │   ├── products.service.ts
 │   ├── categories.service.ts
 │   └── orders.service.ts
+│   └── reviews.service.ts
 │
 ├── store/
 │   ├── cart.store.ts
@@ -205,6 +213,7 @@ src/
 │   ├── product.types.ts
 │   ├── user.types.ts
 │   └── common.types.ts
+│   └── review.types.ts
 │
 └── lib/
     ├── utils.ts
@@ -230,3 +239,31 @@ src/
 #### Запуск
 
 `bun dev`
+
+### Отлично! 🔥
+
+- TypeScript — без ошибок.
+- Production Build — успешно.
+- Главная страница — работает.
+- Каталог — работает.
+- Страница товара /product/[slug] — работает.
+- Мобильная навигация — подключена.
+- Корзина и избранное — интегрированы через AppContext.
+- Мультиязычность — RU / UZ / EN.
+
+`find src/sections src/app src/components -maxdepth 3 -type f`
+
+### BUILD SUCCESS TypeScript OK
+
+- Главную страницу.
+- Каталог товаров.
+- Страницы отдельных товаров.
+- Корзину с сохранением данных.
+- Избранное.
+- Фильтры и сортировку.
+- Три языка: RU / UZ / EN.
+- Адаптивную мобильную навигацию.
+
+_Начнём с проверки структуры проекта._
+
+`find src -maxdepth 3 -type f | sort`
