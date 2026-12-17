@@ -1,13 +1,13 @@
 "use client";
 
 import Link from "next/link";
+import { Suspense } from "react";
 import { usePathname } from "next/navigation";
 
 import { MOBILE_NAV } from "@/configs/navigation.config";
-
 import { useApp } from "@/context/AppContext";
 
-export default function MobileNavigation() {
+function MobileNavigationContent() {
   const pathname = usePathname();
   const { t } = useApp();
 
@@ -58,5 +58,13 @@ export default function MobileNavigation() {
         })}
       </div>
     </nav>
+  );
+}
+
+export default function MobileNavigation() {
+  return (
+    <Suspense fallback={null}>
+      <MobileNavigationContent />
+    </Suspense>
   );
 }
