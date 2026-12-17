@@ -206,20 +206,20 @@ src/
 
 #### Остановить dev-сервер
 
-Ctrl + C
+`Ctrl + C`
 
 #### Проверка типов
 
-bunx tsc --noEmit
+`bunx tsc --noEmit`
 
 #### Удалить старый build cache
 
-rm -rf .next
+`rm -rf .next`
 
 #### Проверка production build
 
-bun run build
+`bun run build`
 
 #### Запуск
 
-bun dev
+`bun dev`
