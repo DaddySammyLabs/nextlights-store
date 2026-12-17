@@ -16,7 +16,6 @@ export default function Providers({ children }: { children: ReactNode }) {
             refetchOnWindowFocus: false,
             retry: 1,
           },
-
           mutations: {
             retry: 0,
           },

@@ -56,7 +56,14 @@ bun add motion lucide-react
 bun add @tanstack/react-query zustand zod
 bun add react-hook-form @hookform/resolvers
 bunx shadcn@latest init
+bun add @tanstack/react-query
 ```
+
+- App Router и базовые страницы.
+- AppContext и управление языком.
+- API Client.
+- products.service.ts.
+- JSON Database, которую мы подготовили ранее.
 
 ## Multilanguages
 

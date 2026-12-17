@@ -38,14 +38,14 @@ export interface IProduct {
 }
 
 export interface IProductFilters {
+  search?: string;
   categoryId?: string;
   brandId?: string;
   minPrice?: number;
   maxPrice?: number;
-  search?: string;
   isFeatured?: boolean;
   isNew?: boolean;
-  sort?: "popular" | "price-asc" | "price-desc" | "newest";
+  sort?: "price-asc" | "price-desc" | "newest" | "popular";
 }
 
 export interface IProductResponse {

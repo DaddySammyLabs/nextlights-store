@@ -15,6 +15,8 @@ import { useApp } from "@/context/AppContext";
 import Container from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 
+import PopularProducts from "./PopularProducts";
+
 export default function HomeSection() {
   const { t } = useApp();
 
@@ -102,7 +104,7 @@ export default function HomeSection() {
           </div>
         </section>
 
-        {/* Categories placeholder */}
+        {/* Categories */}
 
         <section className="py-8">
           <div className="flex items-center justify-between">
@@ -152,17 +154,9 @@ export default function HomeSection() {
           </div>
         </section>
 
-        {/* Future product sections */}
+        {/* Popular Products */}
 
-        <section className="py-10">
-          <h2 className="text-2xl font-bold text-gray-900">{t.home.popular}</h2>
-
-          <div className="mt-5 flex min-h-40 items-center justify-center rounded-2xl border border-dashed border-gray-200 bg-white">
-            <p className="text-sm text-gray-400">
-              Здесь появятся популярные товары
-            </p>
-          </div>
-        </section>
+        <PopularProducts />
       </Container>
     </main>
   );
