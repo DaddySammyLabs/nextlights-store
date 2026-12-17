@@ -1,0 +1,341 @@
+[
+  {
+    "id": "prod-001",
+    "slug": "apple-iphone-16-pro-256gb",
+    "title": {
+      "ru": "Apple iPhone 16 Pro 256GB",
+      "uz": "Apple iPhone 16 Pro 256GB",
+      "en": "Apple iPhone 16 Pro 256GB"
+    },
+    "description": {
+      "ru": "Флагманский смартфон Apple с профессиональной камерой и мощным процессором.",
+      "uz": "Professional kamerali va kuchli protsessorli Apple smartfoni.",
+      "en": "Apple flagship smartphone with a professional camera and powerful processor."
+    },
+    "price": 15990000,
+    "oldPrice": 16990000,
+    "currency": "UZS",
+    "images": [
+      "https://images.unsplash.com/photo-1592750475338-74b7b21085ab",
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+    ],
+    "categoryId": "cat-001",
+    "brandId": "brand-001",
+    "rating": 4.9,
+    "reviewsCount": 128,
+    "discount": 6,
+    "isAvailable": true,
+    "isFeatured": true,
+    "isNew": true,
+    "stock": 15,
+    "createdAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "prod-002",
+    "slug": "samsung-galaxy-s25-ultra",
+    "title": {
+      "ru": "Samsung Galaxy S25 Ultra",
+      "uz": "Samsung Galaxy S25 Ultra",
+      "en": "Samsung Galaxy S25 Ultra"
+    },
+    "description": {
+      "ru": "Мощный смартфон с большим экраном и продвинутыми возможностями камеры.",
+      "uz": "Katta ekran va ilg'or kameraga ega kuchli smartfon.",
+      "en": "Powerful smartphone with a large display and advanced camera capabilities."
+    },
+    "price": 13990000,
+    "oldPrice": 14990000,
+    "currency": "UZS",
+    "images": ["https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"],
+    "categoryId": "cat-001",
+    "brandId": "brand-002",
+    "rating": 4.8,
+    "reviewsCount": 96,
+    "discount": 7,
+    "isAvailable": true,
+    "isFeatured": true,
+    "isNew": true,
+    "stock": 12,
+    "createdAt": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "id": "prod-003",
+    "slug": "xiaomi-redmi-note-14",
+    "title": {
+      "ru": "Xiaomi Redmi Note 14",
+      "uz": "Xiaomi Redmi Note 14",
+      "en": "Xiaomi Redmi Note 14"
+    },
+    "description": {
+      "ru": "Универсальный смартфон с ярким дисплеем и ёмкой батареей.",
+      "uz": "Yorqin displey va katta batareyaga ega universal smartfon.",
+      "en": "Versatile smartphone with a bright display and large battery."
+    },
+    "price": 2890000,
+    "oldPrice": 3190000,
+    "currency": "UZS",
+    "images": ["https://images.unsplash.com/photo-1598327105666-5b89351aff97"],
+    "categoryId": "cat-001",
+    "brandId": "brand-005",
+    "rating": 4.6,
+    "reviewsCount": 74,
+    "discount": 9,
+    "isAvailable": true,
+    "isFeatured": false,
+    "isNew": true,
+    "stock": 35,
+    "createdAt": "2026-12-03T10:00:00.000Z"
+  },
+  {
+    "id": "prod-004",
+    "slug": "nike-air-max-sport",
+    "title": {
+      "ru": "Nike Air Max Sport",
+      "uz": "Nike Air Max Sport",
+      "en": "Nike Air Max Sport"
+    },
+    "description": {
+      "ru": "Комфортные кроссовки для повседневной носки и активного образа жизни.",
+      "uz": "Kundalik foydalanish va faol hayot uchun qulay krossovkalar.",
+      "en": "Comfortable sneakers for everyday wear and an active lifestyle."
+    },
+    "price": 1190000,
+    "oldPrice": 1450000,
+    "currency": "UZS",
+    "images": ["https://images.unsplash.com/photo-1542291026-7eec264c27ff"],
+    "categoryId": "cat-003",
+    "brandId": "brand-003",
+    "rating": 4.7,
+    "reviewsCount": 215,
+    "discount": 18,
+    "isAvailable": true,
+    "isFeatured": true,
+    "isNew": false,
+    "stock": 28,
+    "createdAt": "2026-11-25T10:00:00.000Z"
+  },
+  {
+    "id": "prod-005",
+    "slug": "adidas-originals-sneakers",
+    "title": {
+      "ru": "Adidas Originals Sneakers",
+      "uz": "Adidas Originals Sneakers",
+      "en": "Adidas Originals Sneakers"
+    },
+    "description": {
+      "ru": "Стильные кроссовки Adidas для городского стиля.",
+      "uz": "Shahar uslubi uchun zamonaviy Adidas krossovkalari.",
+      "en": "Stylish Adidas sneakers for everyday city wear."
+    },
+    "price": 990000,
+    "oldPrice": 1190000,
+    "currency": "UZS",
+    "images": ["https://images.unsplash.com/photo-1542291026-7eec264c27ff"],
+    "categoryId": "cat-003",
+    "brandId": "brand-004",
+    "rating": 4.5,
+    "reviewsCount": 89,
+    "discount": 17,
+    "isAvailable": true,
+    "isFeatured": false,
+    "isNew": false,
+    "stock": 20,
+    "createdAt": "2026-11-20T10:00:00.000Z"
+  },
+  {
+    "id": "prod-006",
+    "slug": "modern-minimalist-watch",
+    "title": {
+      "ru": "Minimalist Classic Watch",
+      "uz": "Minimalist Classic Watch",
+      "en": "Minimalist Classic Watch"
+    },
+    "description": {
+      "ru": "Минималистичные наручные часы для повседневного образа.",
+      "uz": "Kundalik obraz uchun minimalist qo'l soati.",
+      "en": "Minimalist wristwatch for an everyday look."
+    },
+    "price": 790000,
+    "oldPrice": null,
+    "currency": "UZS",
+    "images": ["https://images.unsplash.com/photo-1523275335684-37898b6baf30"],
+    "categoryId": "cat-006",
+    "brandId": "brand-001",
+    "rating": 4.6,
+    "reviewsCount": 52,
+    "discount": 0,
+    "isAvailable": true,
+    "isFeatured": true,
+    "isNew": false,
+    "stock": 18,
+    "createdAt": "2026-11-18T10:00:00.000Z"
+  },
+  {
+    "id": "prod-007",
+    "slug": "premium-home-chair",
+    "title": {
+      "ru": "Premium Home Chair",
+      "uz": "Premium Home Chair",
+      "en": "Premium Home Chair"
+    },
+    "description": {
+      "ru": "Современный дизайнерский стул для дома и рабочего пространства.",
+      "uz": "Uy va ish joyi uchun zamonaviy dizaynerlik stuli.",
+      "en": "Modern designer chair for home and workspace."
+    },
+    "price": 1890000,
+    "oldPrice": 2190000,
+    "currency": "UZS",
+    "images": ["https://images.unsplash.com/photo-1503602642458-232111445657"],
+    "categoryId": "cat-004",
+    "brandId": "brand-006",
+    "rating": 4.8,
+    "reviewsCount": 43,
+    "discount": 14,
+    "isAvailable": true,
+    "isFeatured": false,
+    "isNew": true,
+    "stock": 9,
+    "createdAt": "2026-12-05T10:00:00.000Z"
+  },
+  {
+    "id": "prod-008",
+    "slug": "premium-beauty-set",
+    "title": {
+      "ru": "Premium Beauty Set",
+      "uz": "Premium Beauty Set",
+      "en": "Premium Beauty Set"
+    },
+    "description": {
+      "ru": "Набор косметики для ежедневного ухода.",
+      "uz": "Kundalik parvarish uchun kosmetika to'plami.",
+      "en": "Beauty care set for your daily routine."
+    },
+    "price": 450000,
+    "oldPrice": 550000,
+    "currency": "UZS",
+    "images": ["https://images.unsplash.com/photo-1596462502278-27bfdc403348"],
+    "categoryId": "cat-005",
+    "brandId": "brand-006",
+    "rating": 4.7,
+    "reviewsCount": 67,
+    "discount": 18,
+    "isAvailable": true,
+    "isFeatured": true,
+    "isNew": false,
+    "stock": 40,
+    "createdAt": "2026-11-15T10:00:00.000Z"
+  },
+  {
+    "id": "prod-009",
+    "slug": "sony-wireless-headphones",
+    "title": {
+      "ru": "Sony Wireless Headphones",
+      "uz": "Sony Wireless Headphones",
+      "en": "Sony Wireless Headphones"
+    },
+    "description": {
+      "ru": "Беспроводные наушники с качественным звучанием.",
+      "uz": "Yuqori sifatli ovozga ega simsiz quloqchinlar.",
+      "en": "Wireless headphones with high-quality sound."
+    },
+    "price": 2290000,
+    "oldPrice": 2590000,
+    "currency": "UZS",
+    "images": ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e"],
+    "categoryId": "cat-001",
+    "brandId": "brand-006",
+    "rating": 4.9,
+    "reviewsCount": 183,
+    "discount": 12,
+    "isAvailable": true,
+    "isFeatured": true,
+    "isNew": true,
+    "stock": 16,
+    "createdAt": "2026-12-06T10:00:00.000Z"
+  },
+  {
+    "id": "prod-010",
+    "slug": "minimalist-casual-tshirt",
+    "title": {
+      "ru": "Minimalist Casual T-Shirt",
+      "uz": "Minimalist Casual T-Shirt",
+      "en": "Minimalist Casual T-Shirt"
+    },
+    "description": {
+      "ru": "Базовая хлопковая футболка свободного кроя.",
+      "uz": "Erkin bichimli asosiy paxta futbolkasi.",
+      "en": "Basic relaxed-fit cotton T-shirt."
+    },
+    "price": 190000,
+    "oldPrice": 250000,
+    "currency": "UZS",
+    "images": ["https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"],
+    "categoryId": "cat-002",
+    "brandId": "brand-004",
+    "rating": 4.4,
+    "reviewsCount": 38,
+    "discount": 24,
+    "isAvailable": true,
+    "isFeatured": false,
+    "isNew": false,
+    "stock": 50,
+    "createdAt": "2026-11-10T10:00:00.000Z"
+  },
+  {
+    "id": "prod-011",
+    "slug": "modern-table-lamp",
+    "title": {
+      "ru": "Modern Table Lamp",
+      "uz": "Modern Table Lamp",
+      "en": "Modern Table Lamp"
+    },
+    "description": {
+      "ru": "Настольная лампа с современным минималистичным дизайном.",
+      "uz": "Zamonaviy minimalist dizayndagi stol chirog'i.",
+      "en": "Modern minimalist table lamp."
+    },
+    "price": 590000,
+    "oldPrice": null,
+    "currency": "UZS",
+    "images": ["https://images.unsplash.com/photo-1507473885765-e6ed057f782c"],
+    "categoryId": "cat-004",
+    "brandId": "brand-005",
+    "rating": 4.5,
+    "reviewsCount": 29,
+    "discount": 0,
+    "isAvailable": true,
+    "isFeatured": false,
+    "isNew": true,
+    "stock": 14,
+    "createdAt": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "id": "prod-012",
+    "slug": "samsung-wireless-earbuds",
+    "title": {
+      "ru": "Samsung Wireless Earbuds",
+      "uz": "Samsung Wireless Earbuds",
+      "en": "Samsung Wireless Earbuds"
+    },
+    "description": {
+      "ru": "Компактные беспроводные наушники для музыки и звонков.",
+      "uz": "Musiqa va qo'ng'iroqlar uchun ixcham simsiz quloqchinlar.",
+      "en": "Compact wireless earbuds for music and calls."
+    },
+    "price": 890000,
+    "oldPrice": 1090000,
+    "currency": "UZS",
+    "images": ["https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1"],
+    "categoryId": "cat-001",
+    "brandId": "brand-002",
+    "rating": 4.6,
+    "reviewsCount": 91,
+    "discount": 18,
+    "isAvailable": true,
+    "isFeatured": false,
+    "isNew": true,
+    "stock": 22,
+    "createdAt": "2026-12-08T10:00:00.000Z"
+  }
+]

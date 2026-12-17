@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Электроника",
+    "slug": "electronics",
+    "image": "/images/categories/electronics.jpg",
+    "icon": "smartphone",
+    "isActive": true
+  },
+  {
+    "name": "Одежда",
+    "slug": "clothing",
+    "image": "/images/categories/clothing.jpg",
+    "icon": "shirt",
+    "isActive": true
+  },
+  {
+    "name": "Обувь",
+    "slug": "shoes",
+    "image": "/images/categories/shoes.jpg",
+    "icon": "footprints",
+    "isActive": true
+  },
+  {
+    "name": "Дом и интерьер",
+    "slug": "home",
+    "image": "/images/categories/home.jpg",
+    "icon": "house",
+    "isActive": true
+  },
+  {
+    "name": "Красота",
+    "slug": "beauty",
+    "image": "/images/categories/beauty.jpg",
+    "icon": "sparkles",
+    "isActive": true
+  }
+]

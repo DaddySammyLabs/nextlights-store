@@ -1,0 +1,44 @@
+[
+  {
+    "id": "brand-001",
+    "name": "Apple",
+    "slug": "apple",
+    "logo": "",
+    "isActive": true
+  },
+  {
+    "id": "brand-002",
+    "name": "Samsung",
+    "slug": "samsung",
+    "logo": "",
+    "isActive": true
+  },
+  {
+    "id": "brand-003",
+    "name": "Nike",
+    "slug": "nike",
+    "logo": "",
+    "isActive": true
+  },
+  {
+    "id": "brand-004",
+    "name": "Adidas",
+    "slug": "adidas",
+    "logo": "",
+    "isActive": true
+  },
+  {
+    "id": "brand-005",
+    "name": "Xiaomi",
+    "slug": "xiaomi",
+    "logo": "",
+    "isActive": true
+  },
+  {
+    "id": "brand-006",
+    "name": "Sony",
+    "slug": "sony",
+    "logo": "",
+    "isActive": true
+  }
+]

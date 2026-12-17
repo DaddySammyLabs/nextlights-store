@@ -1,0 +1,80 @@
+[
+  {
+    "id": "cat-001",
+    "name": {
+      "ru": "Электроника",
+      "uz": "Elektronika",
+      "en": "Electronics"
+    },
+    "slug": "electronics",
+    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661",
+    "icon": "smartphone",
+    "isActive": true,
+    "order": 1
+  },
+  {
+    "id": "cat-002",
+    "name": {
+      "ru": "Одежда",
+      "uz": "Kiyimlar",
+      "en": "Clothing"
+    },
+    "slug": "clothing",
+    "image": "https://images.unsplash.com/photo-1445205170230-053b83016050",
+    "icon": "shirt",
+    "isActive": true,
+    "order": 2
+  },
+  {
+    "id": "cat-003",
+    "name": {
+      "ru": "Обувь",
+      "uz": "Oyoq kiyimlar",
+      "en": "Shoes"
+    },
+    "slug": "shoes",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+    "icon": "footprints",
+    "isActive": true,
+    "order": 3
+  },
+  {
+    "id": "cat-004",
+    "name": {
+      "ru": "Дом и интерьер",
+      "uz": "Uy va interyer",
+      "en": "Home & Interior"
+    },
+    "slug": "home",
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+    "icon": "house",
+    "isActive": true,
+    "order": 4
+  },
+  {
+    "id": "cat-005",
+    "name": {
+      "ru": "Красота",
+      "uz": "Go'zallik",
+      "en": "Beauty"
+    },
+    "slug": "beauty",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348",
+    "icon": "sparkles",
+    "isActive": true,
+    "order": 5
+  },
+  {
+    "id": "cat-006",
+    "name": {
+      "ru": "Аксессуары",
+      "uz": "Aksessuarlar",
+      "en": "Accessories"
+    },
+    "slug": "accessories",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+    "icon": "watch",
+    "isActive": true,
+    "order": 6
+  }
+]
