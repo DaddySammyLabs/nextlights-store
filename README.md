@@ -2,9 +2,9 @@
 
 ## 🚀 Live Demo
 
-**Live Demo**: [Pizza Shop URL](https://pizza-shop-peach-two.vercel.app)
+**Live Demo**: [Nextlights Store URL](https://pizza-shop-peach-two.vercel.app)
 
-Repository: [GitHub repository URL](https://github.com/DaddySammyLabs/pizza-shop)
+Repository: [GitHub repository URL](https://github.com/DaddySammyLabs/nextlights-store)
 
 ## 📸 Preview
 
