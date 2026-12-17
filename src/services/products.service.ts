@@ -3,7 +3,7 @@ import { api } from "./api";
 import type {
   IProduct,
   IProductFilters,
-  IPaginatedResponse,
+  IProductResponse,
 } from "@/types/product.types";
 
 export const productsService = {
@@ -18,9 +18,7 @@ export const productsService = {
 
     const query = params.toString();
 
-    return api.get<IPaginatedResponse<IProduct>>(
-      `/products${query ? `?${query}` : ""}`,
-    );
+    return api.get<IProductResponse>(`/products${query ? `?${query}` : ""}`);
   },
 
   getBySlug(slug: string) {
